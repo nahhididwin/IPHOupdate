@@ -7,7 +7,9 @@ Do tôi thích IPHO nên tôi đặt tên cả cái repo là IPHO, thực tế t
 
 Nếu bạn muốn tìm nhanh nhất đến phần Toán sau đại học/đại học (PDEs và Giải Tích) mà tôi tìm cách làm nó đơn giản hơn trong việc hiểu (chứ kiến thức vẫn cỡ PDEs Ewans nha, không có cắt đâu lmao), hãy xem: https://github.com/hungdangdinhphu-svg/IPHO/tree/main/folders/from22.07.2026/In-house%20files/To%C3%A1n/Thu%E1%BA%ADt%20to%C3%A1n%20h%C3%B3a%20%26%20T%E1%BB%95ng%20qu%C3%A1t%20h%C3%B3a/Calculus
 
-**Hiển nhiên, có thể có lỗi sai, và thậm chí là lỗi sai lớn.**
+**Hiển nhiên, có thể có lỗi sai, và thậm chí là lỗi sai lớn. Và mọi nội dung trong đây tôi đều không đảm bảo tính chính xác và chặt chẽ của chúng, và tôi sẽ không chịu trách nhiệm về tính chính xác của nhiều thông tin, nên biết cách lọc thông tin hoặc có thể đọc hết toàn bộ để hiểu tôi đang làm gì và lúc đó có lẽ bạn sẽ không thấy khó hiểu nữa, hoặc bạn có thể chọn cách khác, tùy bạn.**
+
+**Nếu có vấn đề về bản quyền, xin hãy liên hệ riêng cho tôi.**
 
 Tuy nhiên, tôi chọn việc ghi đè (tức là nếu có lỗi sai, khả năng cao tôi sẽ không xóa, mà tôi chỉ ghi thêm phần nội dung bổ sung vào bên cạnh) thay vì xóa đi lỗi sai. Tôi nghĩ đó là điều tôi thấy nên làm.
 
@@ -581,6 +583,8 @@ Và thật ra, đối với dân nghiên cứu thì điều này hiển nhiên �
 "Thế còn sự kỷ luật khi học, rèn luyện như nào?"
 
 "Thật ra, không nên dùng kỷ luật, nên giáo dục đúng cách 1 cách tinh vi để cho đối phương cảm nhận được vẻ đẹp của toán học giống như những nhà nghiên cứu sâu sắc. Nhưng dĩ nhiên, trong khoảng 7 ngày đầu thì đúng là phải kỷ luật, ý là kèm 1-1 để đối phương có thể đi được 1 đoạn đã =)), sau đó mới dần chuyển sang vẻ đẹp, chứ đừng kỷ luật đến cuối đời, tạch chắc luôn nếu theo con đường nghiên cứu, với ko nên như thế, như thế chả hay bằng, ý kiến riêng."
+
+"Thực tế, việc tự nhận ra điều này thì mấy lời khuyên kiểu "rủi ro lớn nhất là 'sa đà lý thuyết hóa'..." khá vô dụng, vì ngta tự nhận ra hết r =)), do tôi đã dựa lưng vào toán học và sinh học cơ bản để tự chứng minh rất chặt rằng hsgqg toán nó sẽ phải tuân thủ luật đó dù nó muốn hay ko (trừ khi nó là thiên tài nghĩa đen, tức là ko học kỹ thuật mà tự bịa ra hoàn toàn, cái này cũng có thể có cỡ IMO, nhưng quá hiếm hoi, và tôi cx ko cần đến mức đó, và nếu có 1 hsgqg toán làm đc, khứa đó rất tiềm năng cho nghiên cứu), và nếu nó đã tuân thủ, thì tôi có con đường, đó là copy :p"
 
 Farewell.
 
